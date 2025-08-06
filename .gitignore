@@ -1,0 +1,11 @@
+# Ignore database and CSV
+clima.db
+dados.csv
+
+# Ignore config sensitive data
+config.yaml
+
+# Ignore virtual environment
+venv/
+__pycache__/
+*.pyc
